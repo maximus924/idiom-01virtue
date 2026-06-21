@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一類：品德修養與人格 第031-035篇</title>
+<style>
+:root {
+  --bg:#fbf4ff; --panel:#fffaff; --text:#22142f; --muted:#5f4a6d;
+  --primary:#7b3fa1; --primary-2:#b66bd6; --accent:#8b4db3;
+  --border:#d9bde9; --focus:#4b00ff; --good:#216e43; --bad:#9b1c1c;
+  --shadow:0 16px 36px rgba(81,45,112,.16); --radius:24px; --font-size:18px;
+}
+[data-theme="bw"]{--bg:#000;--panel:#000;--text:#fff;--muted:#fff;--primary:#fff;--primary-2:#fff;--accent:#fff;--border:#fff;--focus:#ff0;--good:#fff;--bad:#fff;--shadow:none}
+[data-theme="by"]{--bg:#000;--panel:#000;--text:#ff0;--muted:#ff0;--primary:#ff0;--primary-2:#ff0;--accent:#ff0;--border:#ff0;--focus:#fff;--good:#ff0;--bad:#ff0;--shadow:none}
+[data-theme="yb"]{--bg:#ff0;--panel:#ff0;--text:#000;--muted:#000;--primary:#000;--primary-2:#000;--accent:#000;--border:#000;--focus:#005fcc;--good:#000;--bad:#000;--shadow:none}
+[data-theme="nbw"]{--bg:#061a40;--panel:#09275f;--text:#fff;--muted:#fff;--primary:#fff;--primary-2:#fff;--accent:#fff;--border:#fff;--focus:#ff0;--good:#fff;--bad:#fff;--shadow:none}
+[data-theme="nby"]{--bg:#061a40;--panel:#09275f;--text:#ff0;--muted:#ff0;--primary:#ff0;--primary-2:#ff0;--accent:#ff0;--border:#ff0;--focus:#fff;--good:#ff0;--bad:#ff0;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at top left,rgba(210,154,255,.45),transparent 34rem),radial-gradient(circle at bottom right,rgba(255,190,225,.35),transparent 30rem),linear-gradient(180deg,var(--bg),var(--bg));color:var(--text);font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:var(--font-size);line-height:1.8}
+a{color:inherit}
+.skip-link{position:absolute;left:.75rem;top:.75rem;z-index:20;transform:translateY(-180%);background:var(--text);color:var(--bg);padding:.7rem 1rem;border-radius:999px}
+.skip-link:focus{transform:translateY(0);outline:4px solid var(--focus)}
+header{padding:2.2rem 1rem 1.2rem}
+.wrapper{width:min(980px,calc(100% - 2rem));margin:0 auto}
+.hero,.card{background:var(--panel);border:2px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1rem,2.8vw,2rem)}
+.hero h1{font-size:clamp(2rem,5vw,3.55rem);margin:0 0 .4rem;letter-spacing:.04em;line-height:1.2}
+.hero p{margin:.25rem 0;color:var(--muted)}
+.hero strong,.idiom-word{color:var(--primary)}
+main{padding:0 1rem 3rem}
+.card{margin:1rem auto}
+.card h2{margin-top:0;font-size:1.55rem;line-height:1.35}
+.card h3{margin-top:1.1rem;font-size:1.22rem}
+.form-row{margin:0 0 1rem}.student-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 .2rem}.student-grid .form-row{margin:0}.student-grid input{background:var(--bg)}
+label{display:block;font-weight:900;margin-bottom:.35rem}
+.hint{color:var(--muted);font-size:.96rem;margin:.2rem 0 .35rem}
+select,input[type="search"],input[type="text"],input[type="email"],textarea{width:100%;border:2px solid var(--border);border-radius:16px;padding:.75rem .9rem;background:var(--bg);color:var(--text);font:inherit}
+textarea{min-height:9rem;resize:vertical}
+select:focus,input:focus,textarea:focus,button:focus,summary:focus{outline:4px solid var(--focus);outline-offset:3px}
+.button-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:.75rem 0}
+button{border:2px solid var(--primary);border-radius:999px;padding:.74rem 1.05rem;background:var(--primary);color:var(--bg);font:inherit;font-weight:900;cursor:pointer}
+button.secondary{background:transparent;color:var(--primary)}
+button.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+button[disabled]{opacity:.55;cursor:not-allowed}
+.status{min-height:1.8rem;border-left:6px solid var(--accent);padding:.55rem .8rem;margin:1rem 0 0;background:color-mix(in srgb,var(--accent) 10%,transparent);font-weight:800}
+.idiom-display{border:2px dashed var(--border);border-radius:20px;padding:1rem;background:color-mix(in srgb,var(--primary-2) 8%,transparent)}
+.idiom-display .main-word{font-size:clamp(2.35rem,8vw,4.5rem);line-height:1.12;font-weight:950;letter-spacing:.16em;margin:.2rem 0;color:var(--primary)}
+.meta-list{display:block;margin:.8rem 0 0}
+.meta-list div{margin:.35rem 0}
+.example-list li{margin:.35rem 0}
+.passage-title{font-size:1.45rem;font-weight:950;margin:0 0 .75rem;color:var(--primary)}
+.reading-passage{white-space:pre-wrap;padding:1rem;border-radius:18px;border:1.5px solid var(--border);background:rgba(255,255,255,.35)}
+.analysis-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin-top:1rem}
+.analysis-box{border:1.5px solid var(--border);border-radius:18px;padding:1rem;background:color-mix(in srgb,var(--primary-2) 6%,transparent)}
+.question{border:2px solid var(--border);border-radius:20px;padding:1rem;margin:1rem 0}
+.question legend{font-weight:950;padding:0 .35rem}
+.option{display:block;padding:.55rem .65rem;margin:.35rem 0;border-radius:14px;border:1px solid transparent}
+.option:hover{border-color:var(--border);background:color-mix(in srgb,var(--primary-2) 8%,transparent)}
+.option input{transform:scale(1.25);margin-right:.55rem}
+.feedback{display:none;margin-top:.7rem;padding:.65rem .8rem;border-radius:14px;font-weight:800}
+.feedback.correct{display:block;border:2px solid var(--good)}
+.feedback.wrong{display:block;border:2px solid var(--bad)}
+.result-box{border-radius:18px;padding:1rem;background:color-mix(in srgb,var(--accent) 10%,transparent);border:2px solid var(--accent);font-weight:900}
+table{width:100%;border-collapse:collapse}
+th,td{border-bottom:1px solid var(--border);padding:.55rem;text-align:left;vertical-align:top}
+th{font-weight:950}
+.details-box{border:1.5px solid var(--border);border-radius:18px;padding:1rem;margin-top:.8rem}
+summary{cursor:pointer;font-weight:950}
+.kbd{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;border:1px solid var(--border);border-bottom-width:3px;border-radius:8px;padding:.08rem .35rem;background:rgba(255,255,255,.3)}
+.button-link{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--primary);border-radius:999px;padding:.74rem 1.05rem;background:var(--primary);color:var(--bg);font:inherit;font-weight:900;text-decoration:none;cursor:pointer}
+.button-link.secondary{background:transparent;color:var(--primary)}
+.hall-row{margin-top:1rem}
+.bottom-hall{padding:0 1rem 3rem}
+.speak-mini{font-size:.96rem;padding:.55rem .85rem}
+.question-title-row{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;justify-content:space-between}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:640px){body{font-size:17px}.student-grid{grid-template-columns:1fr}.button-row{display:block}.button-row button,.button-row .button-link{width:100%;margin:.35rem 0}.question-title-row{display:block}.question-title-row button{width:100%;margin:.35rem 0}.idiom-display .main-word{letter-spacing:.08em}}
+@media print{.skip-link,header,.no-print,button,select,input,textarea,.status,.button-row,.hint,details{display:none!important}body{background:#fff;color:#000}.card{box-shadow:none;border:1px solid #999;break-inside:avoid}main{padding:0}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header><div class="wrapper hero"><h1>第一類：品德修養與人格 第031-035篇</h1><span id="dataCount" class="visually-hidden">0</span><div class="student-grid" aria-label="使用者資訊"><div class="form-row"><label for="studentName">填入姓名</label><input id="studentName" type="text" autocomplete="name" placeholder="請輸入姓名"></div><div class="form-row"><label for="studentGmail">填入寄出 Gmail</label><input id="studentGmail" type="email" inputmode="email" autocomplete="email" placeholder="請輸入 Gmail 信箱"></div></div><div class="button-row hall-row no-print"><a class="button-link" href="index.html">返回大廳</a></div></div></header>
+<main id="main" class="wrapper" tabindex="-1">
+<section class="card" aria-labelledby="settingsTitle" data-step="一、平台設定"><h2 id="settingsTitle">一、平台設定</h2><div class="form-row"><label for="themeSelect">對比色模式</label><select id="themeSelect"><option value="default">浪漫紫色一般模式</option><option value="bw">黑底白字</option><option value="by">黑底黃字</option><option value="yb">黃底黑字</option><option value="nbw">深藍底白字</option><option value="nby">深藍底黃字</option></select></div><div class="form-row"><label for="voiceSelect">朗讀語音模型</label><select id="voiceSelect"><option value="">正在偵測台灣華語語音……</option></select></div><div class="button-row no-print" aria-label="朗讀控制"><button type="button" id="speakArticleBtn" title="快捷鍵 Alt+R" aria-keyshortcuts="Alt+R">朗讀文章（Alt+R）</button><button type="button" id="speakQuestionsBtn" class="secondary" title="快捷鍵 Alt+Q" aria-keyshortcuts="Alt+Q">朗讀題目（Alt+Q）</button><button type="button" id="stopSpeakBtn" class="secondary" title="快捷鍵 Alt+S" aria-keyshortcuts="Alt+S">停止朗讀（Alt+S）</button></div><div id="status" class="status" role="status" aria-live="polite">平台準備中。</div></section>
+<section class="card" aria-labelledby="chooseTitle" data-step="二、選擇成語"><h2 id="chooseTitle">二、選擇成語</h2><div class="form-row"><label for="idiomSelect">成語下拉選單</label><select id="idiomSelect"></select></div></section>
+<section class="card" aria-labelledby="idiomTitle" data-step="三、成語資訊"><h2 id="idiomTitle">三、成語資訊</h2><div class="idiom-display"><p class="hint">目前成語</p><div id="currentIdiom" class="main-word"></div><div class="meta-list"><div><strong>編號：</strong><span id="currentNo"></span></div><div><strong>注音：</strong><span id="currentZhuyin"></span></div><div><strong>分類：</strong><span id="currentCategory"></span></div><div><strong>釋義：</strong><span id="currentMeaning"></span></div><div><strong>原始例句：</strong><span id="currentOriginalExample"></span></div></div></div><h3>生成例句</h3><ol id="exampleList" class="example-list"></ol></section>
+<section class="card" aria-labelledby="readingTitle" data-step="四、閱讀文章"><h2 id="readingTitle">四、閱讀文章</h2><div class="button-row no-print"><button type="button" id="speakArticleInlineBtn" class="secondary speak-mini">朗讀本篇閱讀文章</button></div><div id="passageTitle" class="passage-title"></div><article id="passage" class="reading-passage" tabindex="0" aria-label="閱讀文章"></article><div class="analysis-grid"><div class="analysis-box"><strong>核心情境：</strong><span id="coreContext"></span></div><div class="analysis-box"><strong>主要衝突：</strong><span id="mainConflict"></span></div><div class="analysis-box"><strong>推論線索：</strong><ol id="clueList"></ol></div></div></section>
+<section class="card" aria-labelledby="quizTitle" data-step="五、閱讀測驗"><h2 id="quizTitle">五、會考風格閱讀測驗</h2><form id="quizForm"></form><div class="button-row no-print"><button type="button" id="submitBtn">送出作答</button><button type="button" id="showAnswersBtn" class="secondary">直接顯示答案解析</button><button type="button" id="resetQuizBtn" class="secondary">重新作答</button></div><div id="result" aria-live="polite"></div></section>
+<section class="card" aria-labelledby="teacherTitle" data-step="六、教師備課與輸出"><h2 id="teacherTitle">六、教師備課、PDF 與紀錄</h2><div class="button-row no-print"><button type="button" id="exportPdfBtn">輸出 PDF 檔</button><button type="button" id="downloadTxtBtn" class="secondary">下載 TXT 學習單</button><button type="button" id="downloadJsonBtn" class="secondary">下載 JSON</button><button type="button" id="exportCsvBtn" class="secondary">匯出學習紀錄 CSV</button><button type="button" id="clearHistoryBtn" class="danger">清除本機紀錄</button></div><h3>教學建議</h3><div class="analysis-box"><p><strong>閱讀重點：</strong><span id="teachReading"></span></p><p><strong>成語理解重點：</strong><span id="teachIdiom"></span></p><p><strong>延伸討論題：</strong><span id="teachDiscussion"></span></p></div><h3>本機學習紀錄</h3><div id="historyBox"></div></section>
+<div class="button-row hall-row no-print" aria-label="返回大廳"><a class="button-link" href="index.html">返回大廳</a></div>
+</main>
+<script id="material-data" type="application/json">
+{
+  "資料名稱": "成語閱讀理解教材",
+  "適用對象": "台灣國中一到三年級",
+  "題型風格": "台灣國中教育會考國文閱讀測驗",
+  "教材清單": [
+    {
+      "編號": "031",
+      "成語": "傲視群雄",
+      "注音": "ㄠˋ ㄕˋ ㄑㄩㄣˊ ㄒㄩㄥˊ",
+      "釋義": "形容高傲自負，輕視天下英雄。",
+      "原始例句": "如：「想當年曹操傲視群雄，獨霸中原，不可一世。如今不過是茶餘飯後的話題罷了！」",
+      "生成例句": [
+        "他連續拿下兩次校內冠軍後，開始傲視群雄，再也不願聽取隊友建議。",
+        "真正的高手不會因一時成功就傲視群雄，而會持續觀察別人的長處。"
+      ],
+      "閱讀文章": {
+        "標題": "冠軍隊的第二場比賽",
+        "文章": "校內機器人競賽中，九年級的弘毅帶領隊伍拿下第一名。決賽那天，他設計的循線程式幾乎沒有失誤，讓老師和學弟妹都圍上來稱讚。取得代表學校參加市賽的資格後，弘毅開始覺得其他隊伍不足為懼。隊友提醒他，市賽場地可能有不同材質的地板，他卻說：「我們的程式已經夠強了。」學妹建議多做備用感測器，他也嫌麻煩。練習時，他甚至不讓隊友更改參數，認為大家只要照他的版本執行即可。市賽前一天，主辦單位公布場地照片，跑道反光明顯比校內賽強。隊友再次提醒，他仍只簡單測了幾次。比賽當天，機器人一進入反光區便偏離路線，第二次嘗試也在轉彎處停住。弘毅站在場邊臉色發白，才注意到隔壁隊早已準備兩組感測器與不同參數。返校後，老師沒有責罵他，只請每位隊員寫下「曾被忽略的提醒」。弘毅讀到學妹的紀錄，才發現自己不是輸給對手，而是先輸給了傲視群雄的心態。下一次練習，他把白板分成主程式、備案、風險三欄，請大家輪流提出修改意見。冠軍獎盃仍放在社團櫃裡，但弘毅不再把它擦得最亮，因為他知道，真正要發光的不是獎盃，而是願意繼續學習的眼睛。",
+        "核心情境": "機器人隊在校內賽奪冠後，隊長因自負而忽視隊友提醒，導致市賽失利。",
+        "主要衝突": "弘毅沉浸於冠軍光環，輕視其他隊伍與隊友建議，忽略市賽環境差異帶來的風險。",
+        "推論線索": [
+          "弘毅多次拒絕調整參數與備用感測器，顯示他過度相信自己的版本。",
+          "市賽場地反光造成機器人偏離，證明隊友的提醒並非多餘。",
+          "他後來設立主程式、備案、風險三欄，表示開始重視團隊觀察與風險評估。"
+        ]
+      },
+      "選擇題": [
+        {
+          "題號": 1,
+          "題型": "主旨理解",
+          "題目": "本文最主要想表達的是下列哪一項？",
+          "選項": {
+            "A": "一時成功若讓人輕視他人，就可能遮住繼續學習與修正的能力。",
+            "B": "機器人比賽只要校內賽得冠軍，市賽就不需要再準備。",
+            "C": "隊友提出備案通常會拖慢進度，因此隊長應該避免採納。",
+            "D": "比賽失利全是場地問題，與團隊準備方式無關。"
+          },
+          "正確答案": "A",
+          "解析": "文章寫弘毅因校內冠軍而自負，忽略隊友提醒，市賽失利後才學會聽取建議，故A最符合。B、C正是文中被修正的態度；D忽略他準備不足的原因。"
+        },
+        {
+          "題號": 2,
+          "題型": "文意推論",
+          "題目": "弘毅返校後讀到隊友寫下的『曾被忽略的提醒』，最可能產生什麼理解？",
+          "選項": {
+            "A": "隊友其實早已看見風險，只是自己的自負讓這些提醒沒有被採納。",
+            "B": "隊友故意在比賽前隱瞞問題，希望機器人失敗。",
+            "C": "老師想把市賽失利全部推給學妹。",
+            "D": "只要以後不參加市賽，就不需要面對問題。"
+          },
+          "正確答案": "A",
+          "解析": "學妹曾建議備用感測器，隊友也提醒場地材質差異，這些都被弘毅忽略。B、C、D都沒有文中依據，也與弘毅後來調整做法不符。"
+        },
+        {
+          "題號": 3,
+          "題型": "成語語境判斷",
+          "題目": "下列哪一個情境最適合用「傲視群雄」形容？",
+          "選項": {
+            "A": "他得獎後仍主動請教其他隊伍的做法。",
+            "B": "她第一次參賽就緊張得不敢發言。",
+            "C": "他拿下冠軍後看不起所有對手，認為沒有人值得學習。",
+            "D": "他雖然落敗，仍誠懇祝賀勝出的隊伍。"
+          },
+          "正確答案": "C",
+          "解析": "「傲視群雄」形容高傲自負、輕視眾人，C最符合。A、D呈現謙虛與風度；B是緊張，不是自負。"
+        },
+        {
+          "題號": 4,
+          "題型": "人物分析",
+          "題目": "弘毅後來不再把冠軍獎盃擦得最亮，最能看出他的轉變為何？",
+          "選項": {
+            "A": "他開始明白獎盃不能取代持續學習與團隊合作。",
+            "B": "他已經討厭機器人社，所以不想碰任何社團物品。",
+            "C": "他認為校內冠軍完全沒有任何價值。",
+            "D": "他決定下次仍照自己的方式，不再理會比賽結果。"
+          },
+          "正確答案": "A",
+          "解析": "這個細節象徵弘毅不再沉迷過去成功，而願意把重點放在學習、備案與聽取建議。B、C、D都與後續練習方式相反。"
+        }
+      ],
+      "教學建議": {
+        "閱讀重點": "可引導學生找出弘毅拒絕建議的細節，並分析市賽失利如何回應前文提醒。",
+        "成語理解重點": "「傲視群雄」不是單純能力強或有自信，而是高傲到輕視他人的負面態度。",
+        "延伸討論題": "當團隊曾經成功時，如何避免過去經驗變成新的盲點？"
+      },
+      "品質檢核": {
+        "文章是否為閱讀測驗文本": true,
+        "是否避免成語解釋文": true,
+        "是否適合國中生": true,
+        "是否有推論線索": true,
+        "題目是否具鑑別度": true
+      }
+    },
+    {
+      "編號": "032",
+      "成語": "傲骨嶙峋",
+      "注音": "ㄠˋ ㄍㄨˇ ㄌㄧㄣˊ ㄒㄩㄣˊ",
+      "釋義": "形容人高傲不屈，剛毅正直。",
+      "原始例句": "如：「他一生傲骨嶙峋，絕不與世同流合汙。」",
+      "生成例句": [
+        "面對不合理要求，她仍傲骨嶙峋地堅持說出真相。",
+        "那位老記者傲骨嶙峋，不因權勢壓力而改寫查證過的報導。"
+      ],
+      "閱讀文章": {
+        "標題": "沒有刪掉的那一段",
+        "文章": "校刊社準備製作校園午餐專題，八年級的沛岑負責整理問卷。多數同學肯定菜色變多，卻也有不少人提到湯常常太鹹、素食選項不足。初稿送審時，行政老師看見負面意見，委婉建議把那一段刪掉，理由是校慶快到了，刊物應該多呈現學校亮點。社長也擔心專題無法順利出刊，勸沛岑改成「同學期待更多改善」。沛岑想了一整晚。她知道老師不是惡意，也知道校刊社需要行政支持，但問卷是同學認真填的，如果只留下好聽的句子，這份專題就失去意義。隔天她帶著原始統計與訪談紀錄去找老師，語氣不尖銳，卻很堅定。她說願意刪除情緒化字眼，也願意補上營養師的回應，但不能把主要問題整段拿掉。老師沉默很久，最後同意以「可改善處」呈現。刊物出來後，有家長留言感謝學校願意讓學生真實表達，營養師也在下一次班會說明調整方式。社長後來對沛岑說，她那天看起來像一根很瘦卻折不斷的竹子。沛岑笑了笑，把問卷原稿收進資料夾。她明白，傲骨嶙峋不是故意和所有人作對，而是在壓力之下，仍替事實留下站立的位置。",
+        "核心情境": "校刊午餐專題面臨是否刪除負面問卷意見的壓力。",
+        "主要衝突": "沛岑需要在維持校刊出刊與忠實呈現同學意見之間做選擇。",
+        "推論線索": [
+          "沛岑願意刪除情緒字眼與補上營養師回應，表示她不是任性對抗。",
+          "她堅持不能整段刪除主要問題，顯示她重視事實完整性。",
+          "刊物出來後促成班會說明與調整，證明保留問題具有公共意義。"
+        ]
+      },
+      "選擇題": [
+        {
+          "題號": 1,
+          "題型": "主旨理解",
+          "題目": "本文最主要想表達的是下列哪一項？",
+          "選項": {
+            "A": "剛正的態度不是故意衝突，而是在壓力中仍堅持事實與原則。",
+            "B": "校刊只要有負面意見，就應該拒絕任何老師審閱。",
+            "C": "為了順利出刊，學生應該刪掉所有可能造成討論的內容。",
+            "D": "問卷只需要呈現多數人喜歡的答案，少數意見沒有價值。"
+          },
+          "正確答案": "A",
+          "解析": "文章寫沛岑在壓力下仍保留真實問題，也願意調整表達方式，故A最符合。B把堅持誤解為拒絕溝通；C、D都與保留問題的意義相反。"
+        },
+        {
+          "題號": 2,
+          "題型": "文意推論",
+          "題目": "沛岑願意刪除情緒化字眼、補上營養師回應，最能看出什麼？",
+          "選項": {
+            "A": "她在堅持事實的同時，也願意讓報導更完整、公平。",
+            "B": "她已經同意把所有負面意見刪除。",
+            "C": "她其實不在乎同學填寫的問卷。",
+            "D": "她只想讓校刊看起來更漂亮，內容真假不重要。"
+          },
+          "正確答案": "A",
+          "解析": "她沒有全盤拒絕修改，而是保留主要問題並補足回應，呈現負責的堅持。B、C、D都與她帶著原始統計爭取保留內容相反。"
+        },
+        {
+          "題號": 3,
+          "題型": "成語語境判斷",
+          "題目": "下列哪一句使用「傲骨嶙峋」最恰當？",
+          "選項": {
+            "A": "他因不想做作業而拒絕交學習單，可說傲骨嶙峋。",
+            "B": "她面對壓力仍堅持不改動查證過的事實，展現傲骨嶙峋的精神。",
+            "C": "他看不起所有同學，總是拒絕合作，因此傲骨嶙峋。",
+            "D": "她因為緊張而一句話都不敢說，老師稱她傲骨嶙峋。"
+          },
+          "正確答案": "B",
+          "解析": "「傲骨嶙峋」形容高傲不屈、剛毅正直，B符合。A是逃避責任；C是傲慢自大；D是畏縮，皆不符合正直不屈。"
+        },
+        {
+          "題號": 4,
+          "題型": "人物分析",
+          "題目": "社長說沛岑像『一根很瘦卻折不斷的竹子』，最可能是在形容她什麼特質？",
+          "選項": {
+            "A": "外表強勢、喜歡命令別人。",
+            "B": "雖然不是最有權力的人，仍能堅持原則不被壓彎。",
+            "C": "只要遇到不同意見，就完全不願溝通。",
+            "D": "因為害怕老師，所以最後放棄原本立場。"
+          },
+          "正確答案": "B",
+          "解析": "沛岑只是學生，面對行政與社長壓力仍守住事實，竹子的比喻強調韌性與不屈。A、C、D都不符合她願意溝通但不刪除主要問題的表現。"
+        }
+      ],
+      "教學建議": {
+        "閱讀重點": "可引導學生分析沛岑如何在堅持事實與調整表達之間取得平衡。",
+        "成語理解重點": "「傲骨嶙峋」偏正面，強調剛毅正直、不屈服於不合理壓力，不等於傲慢或任性。",
+        "延伸討論題": "當你被要求淡化或刪除真實問題時，如何用合宜方式堅持原則？"
+      },
+      "品質檢核": {
+        "文章是否為閱讀測驗文本": true,
+        "是否避免成語解釋文": true,
+        "是否適合國中生": true,
+        "是否有推論線索": true,
+        "題目是否具鑑別度": true
+      }
+    },
+    {
+      "編號": "033",
+      "成語": "八面圓通",
+      "注音": "ㄅㄚ ㄇㄧㄢˋ ㄩㄢˊ ㄊㄨㄥ",
+      "釋義": "形容人處世圓滑，善於應付。",
+      "原始例句": "原資料未提供例句",
+      "生成例句": [
+        "他在各方意見之間八面圓通，短時間內讓大家都覺得自己被支持。",
+        "若只求八面圓通而不願表明原則，最後可能讓所有人都失去信任。"
+      ],
+      "閱讀文章": {
+        "標題": "每個人都同意的班長",
+        "文章": "班上要決定校慶攤位，班長承曄負責彙整意見。美術組想做手作卡片，體育組想辦投籃挑戰，導師提醒攤位必須注意安全與成本。承曄很會說話，對美術組說卡片很有質感，對體育組說投籃最吸引人，對導師又說自己會把安全放第一。大家聽完都很滿意，以為班長站在自己這邊。可是會議結束後，承曄遲遲沒有定案，只把三種說法分別寫在不同訊息裡，避免得罪任何一方。準備時間一天天過去，美術組買了紙材，體育組借了球架，總務股長卻還沒拿到正式預算。校慶前一週，三方才發現彼此理解完全不同，氣氛立刻僵住。承曄想再用好話安撫，導師卻請他把所有承諾寫在白板上。那些看似八面圓通的話並排後，竟互相矛盾。承曄低頭承認自己怕被討厭，所以一直說大家想聽的話。最後班上把攤位改成「投籃集點換手作卡片」，降低球架數量，也刪除高成本材料。活動雖然順利完成，承曄卻在檢討時說，讓每個人一開始都開心，不等於真正負責。下次他要先說清楚限制，再討論選擇。原來圓滑可以讓場面暫時好看，但如果沒有原則，最後會讓問題從每個角落一起冒出來。",
+        "核心情境": "班級討論校慶攤位時，班長為避免得罪任何人而對各方說不同承諾。",
+        "主要衝突": "承曄想讓所有人都滿意，卻因不表明限制與取捨，造成準備混亂與信任危機。",
+        "推論線索": [
+          "承曄對不同組別說不同好話，讓大家誤以為他支持自己的方案。",
+          "各組先行準備不同材料與設備，顯示溝通沒有形成共同決定。",
+          "承曄最後承認怕被討厭，說明他的圓滑來自逃避衝突而非真正協調。"
+        ]
+      },
+      "選擇題": [
+        {
+          "題號": 1,
+          "題型": "主旨理解",
+          "題目": "本文最主要想表達的是下列哪一項？",
+          "選項": {
+            "A": "溝通若只追求讓每個人當下滿意，卻不說明限制與原則，反而會造成更大混亂。",
+            "B": "班級活動中，班長應永遠支持最早提出意見的人。",
+            "C": "只要說話好聽，就能解決所有團隊衝突。",
+            "D": "校慶攤位最好不要讓學生討論，以免產生不同意見。"
+          },
+          "正確答案": "A",
+          "解析": "文章呈現承曄因八面圓通而迴避取捨，導致各方理解不同，最後才學會說清楚限制，故A最符合。B、C、D都過度簡化溝通。"
+        },
+        {
+          "題號": 2,
+          "題型": "文意推論",
+          "題目": "導師請承曄把所有承諾寫在白板上，最可能有何用意？",
+          "選項": {
+            "A": "讓大家看見不同承諾之間的矛盾，釐清真正需要取捨的地方。",
+            "B": "讓承曄練習書法，增加校慶海報美感。",
+            "C": "證明所有組別都沒有認真準備。",
+            "D": "讓承曄把責任全部推給美術組。"
+          },
+          "正確答案": "A",
+          "解析": "承諾並排後互相矛盾，白板能讓問題具體呈現。B、C、D都與導師協助釐清的目的不符。"
+        },
+        {
+          "題號": 3,
+          "題型": "成語語境判斷",
+          "題目": "下列哪一個情境最適合用「八面圓通」形容？",
+          "選項": {
+            "A": "他面對不同意見時，只說各方想聽的話，讓場面暫時圓滑。",
+            "B": "她公開說明預算限制，雖有人失望，但大家知道真正情況。",
+            "C": "他完全不和任何人溝通，所有決定都自己做。",
+            "D": "她因不懂活動流程，所以拒絕參加會議。"
+          },
+          "正確答案": "A",
+          "解析": "「八面圓通」形容處世圓滑、善於應付，A符合。B是負責任的清楚溝通；C、D都不是圓滑應對。"
+        },
+        {
+          "題號": 4,
+          "題型": "人物分析",
+          "題目": "承曄在檢討時說『讓每個人一開始都開心，不等於真正負責』，最能看出他的轉變為何？",
+          "選項": {
+            "A": "他理解負責任的協調需要說明限制與取捨，而非只用好話安撫。",
+            "B": "他決定以後不再參與班級任何討論。",
+            "C": "他認為大家開心完全沒有價值，因此應故意讓人不滿。",
+            "D": "他覺得所有錯誤都和自己無關。"
+          },
+          "正確答案": "A",
+          "解析": "承曄從怕得罪人、說好聽話，轉為理解協調需要面對限制與選擇。B、C、D都不是文中呈現的反省。"
+        }
+      ],
+      "教學建議": {
+        "閱讀重點": "可引導學生整理承曄分別對三方說了什麼，並比較這些承諾為何互相衝突。",
+        "成語理解重點": "「八面圓通」可指善於應付各方，但文中提醒若沒有原則，容易變成討好與逃避。",
+        "延伸討論題": "在團隊中，如何兼顧溝通圓融與清楚表達限制？"
+      },
+      "品質檢核": {
+        "文章是否為閱讀測驗文本": true,
+        "是否避免成語解釋文": true,
+        "是否適合國中生": true,
+        "是否有推論線索": true,
+        "題目是否具鑑別度": true
+      }
+    },
+    {
+      "編號": "034",
+      "成語": "八面見光",
+      "注音": "ㄅㄚ ㄇㄧㄢˋ ㄐㄧㄢˋ ㄍㄨㄤ",
+      "釋義": "形容非常圓滑，善於應付。",
+      "原始例句": "原資料未提供例句",
+      "生成例句": [
+        "他在師長和同學之間八面見光，表面上人人滿意，實際問題卻沒有解決。",
+        "若只想八面見光，不願承擔明確立場，終究會失去大家信任。"
+      ],
+      "閱讀文章": {
+        "標題": "亮得看不見方向",
+        "文章": "學生會要討論午餐外訂制度，副會長思穎負責整理提案。校方擔心食安，九年級同學希望增加選擇，合作社則怕營收受影響。思穎很懂得應付場面，和校方開會時強調會尊重安全規範；對九年級說她支持更多自由；到合作社又說學生會不會讓他們吃虧。幾天內，所有人都覺得她八面見光，哪一邊都說得通。可是正式會議上，三方把她的話拿出來對照，才發現每一邊聽到的承諾都不一樣。校方以為學生會願意暫緩外訂，九年級以為下個月就能試辦，合作社則以為學生會會協助衝高飲料銷量。思穎的臉一下子紅了，她想解釋自己只是希望大家先不要衝突，但越說越顯得空泛。會長請她暫停發言，改由各方列出真正不能退讓的底線。最後，他們決定先試辦每週一次外訂，限定合格店家，合作社則增加健康餐盒選項。會後，思穎把會議紀錄重新整理，第一次在表格中寫下「未決事項」而不是把所有欄位都填成漂亮答案。她明白，八面見光看似讓自己站在每道光裡，但如果沒有一條清楚的路，光越亮，影子也越亂。",
+        "核心情境": "學生會討論午餐外訂制度，副會長為了應付各方而給出不一致承諾。",
+        "主要衝突": "思穎想避免衝突、讓各方都滿意，卻因沒有清楚立場與紀錄造成誤解。",
+        "推論線索": [
+          "思穎對校方、九年級與合作社說出不同重點，讓各方產生不同期待。",
+          "正式會議中三方承諾互相衝突，顯示表面圓滑掩蓋了實際問題。",
+          "她最後寫下『未決事項』，表示開始接受問題不必被假裝解決。"
+        ]
+      },
+      "選擇題": [
+        {
+          "題號": 1,
+          "題型": "主旨理解",
+          "題目": "本文最主要想表達的是下列哪一項？",
+          "選項": {
+            "A": "善於應付各方若缺乏清楚紀錄與立場，可能讓不同期待互相衝突。",
+            "B": "午餐外訂制度只要有人反對，就完全不應討論。",
+            "C": "學生會幹部應該永遠站在最多人那一邊，不必管制度細節。",
+            "D": "只要讓每一方都覺得自己贏了，正式會議就不需要開。"
+          },
+          "正確答案": "A",
+          "解析": "思穎為各方說不同承諾，正式會議才暴露矛盾，後來改用底線與未決事項整理，故A最符合。B、C、D都不是文章要強調的負責任協調。"
+        },
+        {
+          "題號": 2,
+          "題型": "文意推論",
+          "題目": "思穎最後在表格中寫下『未決事項』，最可能代表什麼轉變？",
+          "選項": {
+            "A": "她願意承認有些問題尚未解決，不再用漂亮答案掩飾模糊處。",
+            "B": "她決定把所有會議紀錄留白，避免任何人追問。",
+            "C": "她認為學生會已經不需要繼續討論午餐外訂。",
+            "D": "她想把責任全部推給合作社。"
+          },
+          "正確答案": "A",
+          "解析": "『未決事項』表示她開始把不確定處清楚列出，而不是對每一方說好聽話。B、C、D都與會議後重新整理紀錄的負責態度不符。"
+        },
+        {
+          "題號": 3,
+          "題型": "成語語境判斷",
+          "題目": "下列哪一個情境最適合用「八面見光」形容？",
+          "選項": {
+            "A": "他對各方都說不同承諾，表面上圓滑應付，讓每個人暫時滿意。",
+            "B": "她坦白說明方案限制，請大家一起討論可能取捨。",
+            "C": "他完全不理任何意見，只照自己意思執行。",
+            "D": "她因為不熟悉議題，主動請更了解的人補充資料。"
+          },
+          "正確答案": "A",
+          "解析": "「八面見光」形容非常圓滑、善於應付，A最符合。B是透明溝通；C是不溝通；D是負責任求助。"
+        },
+        {
+          "題號": 4,
+          "題型": "人物分析",
+          "題目": "思穎一開始『越說越顯得空泛』，最可能是因為什麼？",
+          "選項": {
+            "A": "她先前沒有真正釐清各方底線，只用模糊說法維持表面和氣。",
+            "B": "她準備了太多具體資料，讓大家聽不懂。",
+            "C": "她已經完整解決問題，只是不想讓會長知道。",
+            "D": "她完全沒有參與任何會前溝通。"
+          },
+          "正確答案": "A",
+          "解析": "她對不同對象說不同話，卻未形成一致方案，因此正式會議中解釋越多越空泛。B與資料不足相反；C、D都不符合前文。"
+        }
+      ],
+      "教學建議": {
+        "閱讀重點": "可引導學生整理三方各自以為思穎承諾了什麼，並討論誤解如何形成。",
+        "成語理解重點": "「八面見光」偏向處世圓滑、善於應付，閱讀時要看它是否暗含缺乏原則的問題。",
+        "延伸討論題": "在協調不同立場時，為什麼『未決事項』有時比勉強說出答案更重要？"
+      },
+      "品質檢核": {
+        "文章是否為閱讀測驗文本": true,
+        "是否避免成語解釋文": true,
+        "是否適合國中生": true,
+        "是否有推論線索": true,
+        "題目是否具鑑別度": true
+      }
+    },
+    {
+      "編號": "035",
+      "成語": "公平正大",
+      "注音": "ㄍㄨㄥ ㄆㄧㄥˊ ㄓㄥˋ ㄉㄚˋ",
+      "釋義": "形容品性坦蕩、正直而不偏私。",
+      "原始例句": "原資料未提供例句",
+      "生成例句": [
+        "班級幹部選拔採用公開標準，過程公平正大，讓大家心服口服。",
+        "他雖然和參賽者是好友，仍依照規則評分，展現公平正大的態度。"
+      ],
+      "閱讀文章": {
+        "標題": "公開的評分表",
+        "文章": "學校要選拔代表參加縣內朗讀比賽，國文老師請各班推薦一名學生，再由評審小組複選。八年級的若安是班上朗讀最穩的人，也是班長的好友。初選前，班長負責統整報名名單，許多同學都猜他會直接替若安拉票。若安也有些不自在，怕大家覺得結果早已決定。班長想了想，決定把評分項目貼在公告欄：語音清晰、情感掌握、節奏控制與臨場穩定各占二十五分，並邀請三位不同科任老師聽選。初選當天，若安表現很好，但另一位平常安靜的庭愷在故事轉折處讀得更有層次。分數公布時，庭愷以一分勝出。教室裡有人看向班長，似乎等著看他會不會不高興。班長卻先鼓掌，並把三張評分表貼出，讓大家看到每位老師的分數與評語。若安下課後說自己有點失落，但也承認庭愷在情感處理上更細。代表名單送出後，庭愷請若安陪他練習咬字，若安答應了。導師在班會上說，公平正大不是讓朋友永遠得利，而是讓每個人的努力都能在同一把尺上被看見。班長把公告欄上的評分表收下來時，覺得那幾張紙比任何拉票都更有力量。因為真正讓人信服的結果，不是誰聲音最大，而是規則清楚、過程坦蕩。",
+        "核心情境": "班級選拔朗讀代表時，班長的好友也參賽，班上關心選拔是否公平。",
+        "主要衝突": "班長可能因友情受到質疑，必須讓選拔過程透明，避免偏私。",
+        "推論線索": [
+          "班長公開評分項目並邀請三位科任老師，顯示他降低個人偏私的影響。",
+          "庭愷以一分勝出後，班長先鼓掌並公布評分表，展現接受結果的態度。",
+          "若安願意陪庭愷練習，暗示公平結果也能維持同學之間的信任。"
+        ]
+      },
+      "選擇題": [
+        {
+          "題號": 1,
+          "題型": "主旨理解",
+          "題目": "本文最主要想表達的是下列哪一項？",
+          "選項": {
+            "A": "公平的選拔需要清楚規則與透明過程，而不是依靠人情或猜測。",
+            "B": "班長的朋友參加比賽時，應該直接獲得代表資格。",
+            "C": "朗讀比賽只看聲音大小，情感與節奏並不重要。",
+            "D": "公開分數一定會破壞同學感情，因此不應讓學生知道結果。"
+          },
+          "正確答案": "A",
+          "解析": "文章重點在班長公開評分項目、邀請多位老師並公布評分表，讓結果令人信服。B是偏私；C與評分項目不符；D與若安和庭愷後續合作相反。"
+        },
+        {
+          "題號": 2,
+          "題型": "文意推論",
+          "題目": "班長邀請三位不同科任老師聽選，最可能是為了什麼？",
+          "選項": {
+            "A": "減少單一個人偏好影響結果，讓評選更客觀。",
+            "B": "讓初選時間拖得更久，避免公布結果。",
+            "C": "證明自己完全不需要負責選拔流程。",
+            "D": "讓若安因為緊張而故意失常。"
+          },
+          "正確答案": "A",
+          "解析": "多位老師評分能降低班長與參賽者友情造成的質疑，也讓結果更具公信力。B、C、D都缺乏文中依據。"
+        },
+        {
+          "題號": 3,
+          "題型": "成語語境判斷",
+          "題目": "下列哪一個情境最適合用「公平正大」形容？",
+          "選項": {
+            "A": "評審事先公布標準，依照同一規則評分，並願意公開評語。",
+            "B": "班長只讓自己的好友參賽，避免其他人競爭。",
+            "C": "老師因為某位學生平時乖巧，就直接給他最高分。",
+            "D": "同學私下交換票數，讓特定人一定當選。"
+          },
+          "正確答案": "A",
+          "解析": "「公平正大」形容坦蕩正直、不偏私，A符合公開標準與一致規則。B、C、D都有偏私或不正當操作。"
+        },
+        {
+          "題號": 4,
+          "題型": "人物分析",
+          "題目": "若安雖然失落，仍答應陪庭愷練習，最能看出什麼？",
+          "選項": {
+            "A": "她理解選拔過程清楚合理，因此能接受結果並支持代表同學。",
+            "B": "她其實完全不在乎朗讀比賽，所以沒有任何情緒。",
+            "C": "她想藉練習機會讓庭愷表現變差。",
+            "D": "她認為班長背叛自己，所以故意表現大方。"
+          },
+          "正確答案": "A",
+          "解析": "若安承認庭愷情感處理更細，並願意協助練習，顯示她接受公平結果。B忽略她有失落；C、D沒有文中依據。"
+        }
+      ],
+      "教學建議": {
+        "閱讀重點": "可引導學生分析班長如何透過公開標準、多位評審與公布評分表建立信任。",
+        "成語理解重點": "「公平正大」重點在不偏私、過程坦蕩，不只是結果讓某人滿意。",
+        "延伸討論題": "班級選拔或分組時，哪些做法能讓大家覺得過程公平？"
+      },
+      "品質檢核": {
+        "文章是否為閱讀測驗文本": true,
+        "是否避免成語解釋文": true,
+        "是否適合國中生": true,
+        "是否有推論線索": true,
+        "題目是否具鑑別度": true
+      }
+    }
+  ]
+}
+</script>
+<script>
+const MATERIAL = JSON.parse(document.getElementById('material-data').textContent);
+const DATA = MATERIAL.教材清單 || [];
+const STORAGE_HISTORY = 'idiomReadingLinearHistoryV1';
+const STORAGE_THEME = 'idiomReadingLinearThemeV1';
+const state = { currentIndex: 0, filtered: DATA.slice(), voices: [], answersShown: false };
+const els = {
+  dataCount: document.getElementById('dataCount'),
+  studentName: document.getElementById('studentName'), studentGmail: document.getElementById('studentGmail'),
+  themeSelect: document.getElementById('themeSelect'), voiceSelect: document.getElementById('voiceSelect'), status: document.getElementById('status'),
+  idiomSelect: document.getElementById('idiomSelect'),
+  currentIdiom: document.getElementById('currentIdiom'), currentNo: document.getElementById('currentNo'), currentZhuyin: document.getElementById('currentZhuyin'), currentCategory: document.getElementById('currentCategory'), currentMeaning: document.getElementById('currentMeaning'), currentOriginalExample: document.getElementById('currentOriginalExample'), exampleList: document.getElementById('exampleList'),
+  passageTitle: document.getElementById('passageTitle'), passage: document.getElementById('passage'), coreContext: document.getElementById('coreContext'), mainConflict: document.getElementById('mainConflict'), clueList: document.getElementById('clueList'),
+  quizForm: document.getElementById('quizForm'), submitBtn: document.getElementById('submitBtn'), showAnswersBtn: document.getElementById('showAnswersBtn'), resetQuizBtn: document.getElementById('resetQuizBtn'), result: document.getElementById('result'),
+  speakArticleBtn: document.getElementById('speakArticleBtn'), speakArticleInlineBtn: document.getElementById('speakArticleInlineBtn'), speakQuestionsBtn: document.getElementById('speakQuestionsBtn'), stopSpeakBtn: document.getElementById('stopSpeakBtn'),
+  exportPdfBtn: document.getElementById('exportPdfBtn'), downloadTxtBtn: document.getElementById('downloadTxtBtn'), downloadJsonBtn: document.getElementById('downloadJsonBtn'), exportCsvBtn: document.getElementById('exportCsvBtn'), clearHistoryBtn: document.getElementById('clearHistoryBtn'),
+  teachReading: document.getElementById('teachReading'), teachIdiom: document.getElementById('teachIdiom'), teachDiscussion: document.getElementById('teachDiscussion'), historyBox: document.getElementById('historyBox')
+};
+function escapeHtml(value) { return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
+function normalize(value) { return String(value || '').toLowerCase().trim(); }
+function itemLabel(item) { return `${item.編號}｜${item.成語}`; }
+function currentItem() { return DATA[state.currentIndex] || DATA[0]; }
+function setStatus(message) { els.status.textContent = message; }
+const COURSE_TITLE = '01成語類別. 品德修養與人格（360筆）';
+const STORAGE_PROFILE = 'idiomReadingProfileV1';
+function pad2(n) { return String(n).padStart(2, '0'); }
+function nowInfo() {
+  const d = new Date();
+  const display = d.toLocaleString('zh-TW', { hour12:false });
+  const file = `${d.getFullYear()}${pad2(d.getMonth()+1)}${pad2(d.getDate())}_${pad2(d.getHours())}${pad2(d.getMinutes())}${pad2(d.getSeconds())}`;
+  return { display, file };
+}
+function profileValues(exportedAt='') {
+  return {
+    name: (els.studentName?.value || '').trim(),
+    gmail: (els.studentGmail?.value || '').trim(),
+    exportedAt
+  };
+}
+function outputMetaText(exportedAt) {
+  const p = profileValues(exportedAt);
+  return `教材名稱：${COURSE_TITLE}
+輸出日期時間：${p.exportedAt}
+姓名：${p.name || '未填寫'}
+寄出 Gmail：${p.gmail || '未填寫'}
+`;
+}
+function saveProfile() {
+  try { localStorage.setItem(STORAGE_PROFILE, JSON.stringify(profileValues())); } catch {}
+}
+function loadProfile() {
+  try {
+    const p = JSON.parse(localStorage.getItem(STORAGE_PROFILE) || '{}');
+    if (els.studentName) els.studentName.value = p.name || '';
+    if (els.studentGmail) els.studentGmail.value = p.gmail || '';
+  } catch {}
+}
+function categories() { return ['全部教材']; }
+function renderProgress() { }
+function updateProgressByScroll() { }
+function renderCategories() { }
+function filterItems() { state.filtered = DATA.slice(); }
+function populateIdiomOptions(keepCurrent=true) {
+  const currentId = currentItem()?.編號;
+  filterItems();
+  els.idiomSelect.innerHTML = state.filtered.map(item => `<option value="${escapeHtml(item.編號)}">${escapeHtml(itemLabel(item))}</option>`).join('');
+  const target = keepCurrent && state.filtered.some(i => i.編號 === currentId) ? currentId : state.filtered[0]?.編號;
+  if (target) els.idiomSelect.value = target;
+}
+function selectById(id, scroll=false) {
+  const idx = DATA.findIndex(item => item.編號 === id);
+  if (idx >= 0) state.currentIndex = idx;
+  renderCurrent();
+  if (scroll) document.getElementById('idiomTitle').scrollIntoView({behavior:'smooth', block:'start'});
+}
+function renderCurrent() {
+  const item = currentItem();
+  if (!item) return;
+  els.idiomSelect.value = item.編號;
+  els.currentIdiom.textContent = item.成語;
+  els.currentNo.textContent = item.編號;
+  els.currentZhuyin.textContent = item.注音 || '';
+  els.currentCategory.textContent = '品德修養與人格';
+  els.currentMeaning.textContent = item.釋義 || '';
+  els.currentOriginalExample.textContent = item.原始例句 || '原資料未提供例句';
+  els.exampleList.innerHTML = (item.生成例句 || []).map(x => `<li>${escapeHtml(x)}</li>`).join('');
+  els.passageTitle.textContent = item.閱讀文章?.標題 || '';
+  els.passage.textContent = item.閱讀文章?.文章 || '';
+  els.coreContext.textContent = item.閱讀文章?.核心情境 || '';
+  els.mainConflict.textContent = item.閱讀文章?.主要衝突 || '';
+  els.clueList.innerHTML = (item.閱讀文章?.推論線索 || []).map(x => `<li>${escapeHtml(x)}</li>`).join('');
+  els.teachReading.textContent = item.教學建議?.閱讀重點 || '';
+  els.teachIdiom.textContent = item.教學建議?.成語理解重點 || '';
+  els.teachDiscussion.textContent = item.教學建議?.延伸討論題 || '';
+  state.answersShown = false;
+  renderQuiz();
+  els.result.innerHTML = '';
+  setStatus(`已載入「${item.成語}」。可往下閱讀文章並完成 ${(item.選擇題||[]).length} 題測驗。`);
+}
+function optionText(q, key) { return q.選項?.[key] ?? ''; }
+function renderQuiz() {
+  const item = currentItem();
+  const questions = item.選擇題 || [];
+  els.quizForm.innerHTML = questions.map((q, idx) => {
+    const keys = ['A','B','C','D'];
+    return `<fieldset class="question"><legend>第 ${q.題號 || idx+1} 題｜${escapeHtml(q.題型 || '')}</legend><div class="question-title-row"><p>${escapeHtml(q.題目 || '')}</p><button type="button" class="secondary speak-mini speak-question-btn no-print" data-qidx="${idx}">朗讀本題</button></div>${keys.map(k => `<label class="option"><input type="radio" name="q${idx}" value="${k}">${k}. ${escapeHtml(optionText(q,k))}</label>`).join('')}<div class="feedback" id="fb${idx}" aria-live="polite"></div></fieldset>`;
+  }).join('');
+}
+function showFeedback(force=false) {
+  const item = currentItem();
+  const questions = item.選擇題 || [];
+  let score = 0, answered = 0;
+  questions.forEach((q, idx) => {
+    const chosen = els.quizForm.querySelector(`input[name="q${idx}"]:checked`);
+    const fb = document.getElementById(`fb${idx}`);
+    const isCorrect = chosen && chosen.value === q.正確答案;
+    if (chosen) answered += 1;
+    if (isCorrect) score += 1;
+    fb.className = 'feedback';
+    if (force && !chosen) {
+      fb.classList.add('wrong');
+      fb.textContent = `未作答。正確答案：${q.正確答案}。解析：${q.解析}`;
+    } else if (chosen) {
+      fb.classList.add(isCorrect ? 'correct' : 'wrong');
+      fb.textContent = isCorrect ? `答對。解析：${q.解析}` : `答錯。你選擇 ${chosen.value}，正確答案：${q.正確答案}。解析：${q.解析}`;
+    } else {
+      fb.style.display = 'none';
+      fb.textContent = '';
+    }
+  });
+  if (force || answered === questions.length) {
+    const percent = questions.length ? Math.round(score / questions.length * 100) : 0;
+    els.result.innerHTML = `<div class="result-box">本次得分：${score} / ${questions.length}（${percent}%）。</div>`;
+    saveHistory(score, questions.length);
+    renderHistory();
+    setStatus(`已完成作答。「${item.成語}」得分 ${score} / ${questions.length}。`);
+  } else {
+    els.result.innerHTML = `<div class="result-box">還有 ${questions.length - answered} 題尚未作答。若要直接看詳解，請按「直接顯示答案解析」。</div>`;
+    setStatus('尚有題目未作答。');
+  }
+}
+function resetQuiz() { renderQuiz(); els.result.innerHTML=''; setStatus('已重設本題作答。'); }
+function getHistory() { try { return JSON.parse(localStorage.getItem(STORAGE_HISTORY) || '[]'); } catch { return []; } }
+function saveHistory(score,total) {
+  const item = currentItem();
+  const t = nowInfo();
+  const p = profileValues(t.display);
+  const history = getHistory();
+  history.unshift({date:t.display, name:p.name, gmail:p.gmail, idiom:item.成語, no:item.編號, score, total});
+  localStorage.setItem(STORAGE_HISTORY, JSON.stringify(history.slice(0,80)));
+}
+function renderHistory() {
+  const history = getHistory();
+  if (!history.length) { els.historyBox.innerHTML = '<p class="hint">尚無紀錄。作答後會存在本機瀏覽器，不需要資料庫。</p>'; return; }
+  const rows = history.slice(0,15).map(h => `<tr><td>${escapeHtml(h.date)}</td><td>${escapeHtml(h.name || '')}</td><td>${escapeHtml(h.gmail || '')}</td><td>${escapeHtml(h.no || '')}</td><td>${escapeHtml(h.idiom)}</td><td>${h.score}/${h.total}</td></tr>`).join('');
+  els.historyBox.innerHTML = `<table><thead><tr><th>作答時間</th><th>姓名</th><th>寄出 Gmail</th><th>編號</th><th>成語</th><th>分數</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+function exportHistoryCsv() {
+  const history = getHistory();
+  const t = nowInfo();
+  const p = profileValues(t.display);
+  const header = ['匯出日期時間','姓名','寄出 Gmail','作答時間','編號','成語','分數','總題數'];
+  const rows = history.map(h => [t.display, p.name || h.name || '', p.gmail || h.gmail || '', h.date, h.no, h.idiom, h.score, h.total]);
+  const csv = [header].concat(rows).map(row => row.map(v => `"${String(v ?? '').replace(/"/g,'""')}"`).join(',')).join('\n');
+  downloadFile(`成語閱讀理解學習紀錄_${t.file}.csv`,'﻿'+csv,'text/csv;charset=utf-8');
+  setStatus(`已匯出 CSV 學習紀錄，匯出時間：${t.display}。`);
+}
+function learningSheetText(items=[currentItem()], exportedAt='') {
+  const meta = outputMetaText(exportedAt || nowInfo().display);
+  const body = items.map(item => {
+    const qText = (item.選擇題||[]).map(q => `
+第${q.題號}題｜${q.題型}
+${q.題目}
+A. ${optionText(q,'A')}
+B. ${optionText(q,'B')}
+C. ${optionText(q,'C')}
+D. ${optionText(q,'D')}
+答案：${q.正確答案}
+解析：${q.解析}`).join('\n');
+    return `${item.編號} ${item.成語}
+注音：${item.注音}
+釋義：${item.釋義}
+
+生成例句：
+${(item.生成例句||[]).map((s,i)=>`${i+1}. ${s}`).join('\n')}
+
+${item.閱讀文章?.標題||''}
+${item.閱讀文章?.文章||''}
+
+推論線索：
+${(item.閱讀文章?.推論線索||[]).map((s,i)=>`${i+1}. ${s}`).join('\n')}
+${qText}
+
+教學建議：
+閱讀重點：${item.教學建議?.閱讀重點||''}
+成語理解重點：${item.教學建議?.成語理解重點||''}
+延伸討論題：${item.教學建議?.延伸討論題||''}`;
+  }).join('\n\n==============================\n\n');
+  return `${meta}\n${body}`;
+}
+function exportJsonData(exportedAt) {
+  const p = profileValues(exportedAt);
+  return {
+    "輸出資訊": {
+      "教材名稱": COURSE_TITLE,
+      "輸出日期時間": p.exportedAt,
+      "姓名": p.name || "未填寫",
+      "寄出 Gmail": p.gmail || "未填寫"
+    },
+    "教材資料": MATERIAL
+  };
+}
+function downloadFile(name, content, type) {
+  const blob = new Blob([content], {type});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+}
+async function copyText(text, okMessage) {
+  try { await navigator.clipboard.writeText(text); setStatus(okMessage); }
+  catch {
+    const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); setStatus(okMessage);
+  }
+}
+function isTaiwanVoice(voice) {
+  const combined = `${voice.lang||''} ${voice.name||''} ${voice.voiceURI||''}`.toLowerCase();
+  const hasTaiwan = (voice.lang||'').toLowerCase() === 'zh-tw' || combined.includes('taiwan') || combined.includes('台灣') || combined.includes('臺灣');
+  const excluded = /zh-cn|zh-hk|hong\s*kong|hongkong|china|中國|大陆|大陸|cantonese|廣東|广东|粵|粤|hk|cn/.test(combined);
+  return hasTaiwan && !excluded;
+}
+function loadVoices() {
+  if (!('speechSynthesis' in window)) { els.voiceSelect.innerHTML='<option value="">此瀏覽器不支援朗讀</option>'; els.voiceSelect.disabled=true; return; }
+  const all = window.speechSynthesis.getVoices();
+  const tw = all.filter(isTaiwanVoice);
+  state.voices = tw; els.voiceSelect.innerHTML = '';
+  if (!tw.length) { const opt=document.createElement('option'); opt.value=''; opt.textContent='找不到台灣華語語音'; els.voiceSelect.appendChild(opt); els.voiceSelect.disabled=true; setStatus('目前瀏覽器沒有偵測到台灣華語語音；請在作業系統或瀏覽器新增繁體中文／台灣語音。'); return; }
+  els.voiceSelect.disabled=false;
+  tw.forEach((v,idx)=>{ const opt=document.createElement('option'); opt.value=String(idx); opt.textContent=`${v.name}（${v.lang||'zh-TW'}）`; els.voiceSelect.appendChild(opt); });
+  setStatus(`已偵測到 ${tw.length} 個台灣華語語音，可使用朗讀功能。`);
+}
+function speak(text) {
+  if (!('speechSynthesis' in window)) { setStatus('此瀏覽器不支援朗讀功能。'); return; }
+  if (!state.voices.length) { setStatus('尚未偵測到台灣華語語音，因此不啟動朗讀。'); return; }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.lang='zh-TW'; u.rate=.92; u.pitch=1;
+  const idx = Number(els.voiceSelect.value || 0); if (state.voices[idx]) u.voice = state.voices[idx];
+  u.onstart=()=>setStatus('開始朗讀。'); u.onend=()=>setStatus('朗讀完成。'); u.onerror=()=>setStatus('朗讀發生問題，請確認台灣華語語音是否可用。');
+  window.speechSynthesis.speak(u);
+}
+
+function articleSpeech() {
+  const item = currentItem();
+  return `${item.成語}。${item.閱讀文章?.標題||''}。${item.閱讀文章?.文章||''}`;
+}
+function singleQuestionSpeech(idx) {
+  const item = currentItem();
+  const q = (item.選擇題 || [])[idx];
+  if (!q) return '';
+  return `第${idx+1}題，${q.題型 || ''}。${q.題目 || ''}。選項A，${optionText(q,'A')}。選項B，${optionText(q,'B')}。選項C，${optionText(q,'C')}。選項D，${optionText(q,'D')}。`;
+}
+function questionSpeech() {
+  const item = currentItem();
+  return (item.選擇題||[]).map((q,i)=>`第${i+1}題。${q.題目}。選項A，${optionText(q,'A')}。選項B，${optionText(q,'B')}。選項C，${optionText(q,'C')}。選項D，${optionText(q,'D')}。`).join('');
+}
+function pdfMarkup(items, exportedAt='') {
+  const p = profileValues(exportedAt || nowInfo().display);
+  const all = items.map(item => `
+    <section class="pdf-item">
+      <h1>${escapeHtml(item.編號)} ${escapeHtml(item.成語)}</h1>
+      <p><strong>注音：</strong>${escapeHtml(item.注音)}</p>
+      <p><strong>釋義：</strong>${escapeHtml(item.釋義)}</p>
+      <p><strong>原始例句：</strong>${escapeHtml(item.原始例句 || '原資料未提供例句')}</p>
+      <h2>生成例句</h2><ol>${(item.生成例句||[]).map(s=>`<li>${escapeHtml(s)}</li>`).join('')}</ol>
+      <h2>${escapeHtml(item.閱讀文章?.標題||'閱讀文章')}</h2><p class="passage">${escapeHtml(item.閱讀文章?.文章||'')}</p>
+      <h2>推論線索</h2><ol>${(item.閱讀文章?.推論線索||[]).map(s=>`<li>${escapeHtml(s)}</li>`).join('')}</ol>
+      <h2>閱讀測驗與解析</h2>
+      ${(item.選擇題||[]).map(q => `<div class="q"><p><strong>第${q.題號}題｜${escapeHtml(q.題型)}</strong></p><p>${escapeHtml(q.題目)}</p><ol class="opts"><li>A. ${escapeHtml(optionText(q,'A'))}</li><li>B. ${escapeHtml(optionText(q,'B'))}</li><li>C. ${escapeHtml(optionText(q,'C'))}</li><li>D. ${escapeHtml(optionText(q,'D'))}</li></ol><p><strong>答案：</strong>${escapeHtml(q.正確答案)}　<strong>解析：</strong>${escapeHtml(q.解析)}</p></div>`).join('')}
+      <h2>教學建議</h2><p><strong>閱讀重點：</strong>${escapeHtml(item.教學建議?.閱讀重點||'')}</p><p><strong>成語理解重點：</strong>${escapeHtml(item.教學建議?.成語理解重點||'')}</p><p><strong>延伸討論題：</strong>${escapeHtml(item.教學建議?.延伸討論題||'')}</p>
+    </section>`).join('');
+  return `<div class="pdf-doc"><h1>${escapeHtml(COURSE_TITLE)}</h1><div class="pdf-meta"><p><strong>輸出日期時間：</strong>${escapeHtml(p.exportedAt)}</p><p><strong>姓名：</strong>${escapeHtml(p.name || '未填寫')}</p><p><strong>寄出 Gmail：</strong>${escapeHtml(p.gmail || '未填寫')}</p></div><p>${escapeHtml(MATERIAL.適用對象)}｜${escapeHtml(MATERIAL.題型風格)}</p>${all}</div>`;
+}
+function pdfCss() { return `<style>body{font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;color:#111;background:#fff;line-height:1.75;font-size:15px}.pdf-doc{max-width:760px;margin:0 auto}h1{font-size:26px;color:#6f2c91;border-bottom:2px solid #9b59b6;padding-bottom:6px}h2{font-size:19px;color:#6f2c91;margin-top:18px}.pdf-item{break-after:page;margin-bottom:28px}.pdf-item:last-child{break-after:auto}.passage{white-space:pre-wrap;border:1px solid #bbb;padding:12px;border-radius:8px}.q{border:1px solid #bbb;border-radius:8px;padding:10px;margin:10px 0}.opts{list-style:none;padding-left:0}li{margin:3px 0}@page{size:A4;margin:16mm}</style>`; }
+function loadHtml2Pdf() {
+  return new Promise((resolve, reject) => {
+    if (window.html2pdf) return resolve(window.html2pdf);
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+    s.onload = () => resolve(window.html2pdf);
+    s.onerror = reject;
+    document.head.appendChild(s);
+    setTimeout(() => reject(new Error('PDF 套件載入逾時')), 9000);
+  });
+}
+async function exportPdf(items, filename, exportedAt) {
+  setStatus('正在準備 PDF。若第一次使用，可能需要載入 PDF 套件。');
+  const html = pdfMarkup(items, exportedAt);
+  const container = document.createElement('div');
+  container.style.position='fixed'; container.style.left='-10000px'; container.style.top='0'; container.style.width='794px'; container.style.background='#fff'; container.style.color='#000'; container.style.padding='24px';
+  container.innerHTML = pdfCss() + html;
+  document.body.appendChild(container);
+  try {
+    const h2p = await loadHtml2Pdf();
+    await h2p().set({margin:10, filename, image:{type:'jpeg', quality:0.98}, html2canvas:{scale:2, useCORS:true}, jsPDF:{unit:'mm', format:'a4', orientation:'portrait'}}).from(container).save();
+    setStatus(`已輸出 PDF：${filename}`);
+  } catch (err) {
+    setStatus('直接下載 PDF 未成功，已改用瀏覽器另存 PDF 視窗。請在對話框選擇「另存為 PDF」。');
+    const w = window.open('', '_blank');
+    if (w) {
+      const opener = '<scr' + 'ipt>';
+      const closer = '<' + '/scr' + 'ipt>';
+      w.document.write(`<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>${escapeHtml(filename)}</title>${pdfCss()}</head><body>${html}${opener}window.onload=()=>setTimeout(()=>window.print(),300);${closer}</body></html>`);
+      w.document.close();
+    } else { alert('瀏覽器封鎖彈出視窗，請允許彈出視窗後再試一次。'); }
+  } finally { container.remove(); }
+}
+function bindEvents() {
+  els.themeSelect.addEventListener('change',()=>{ const value=els.themeSelect.value; document.documentElement.dataset.theme=value==='default'?'':value; localStorage.setItem(STORAGE_THEME,value); setStatus(`已切換對比色模式：${els.themeSelect.options[els.themeSelect.selectedIndex].textContent}。`); });
+  els.voiceSelect.addEventListener('change',()=>setStatus('已切換朗讀語音。'));
+  [els.studentName, els.studentGmail].forEach(input => input && input.addEventListener('input', saveProfile));
+  els.idiomSelect.addEventListener('change',()=>selectById(els.idiomSelect.value, true));
+  els.submitBtn.addEventListener('click',()=>showFeedback(false));
+  els.showAnswersBtn.addEventListener('click',()=>showFeedback(true));
+  els.resetQuizBtn.addEventListener('click',resetQuiz);
+  els.quizForm.addEventListener('click', event => {
+    const btn = event.target.closest('.speak-question-btn');
+    if (!btn) return;
+    speak(singleQuestionSpeech(Number(btn.dataset.qidx)));
+  });
+  els.speakArticleBtn.addEventListener('click',()=>speak(articleSpeech()));
+  els.speakArticleInlineBtn.addEventListener('click',()=>speak(articleSpeech()));
+  els.speakQuestionsBtn.addEventListener('click',()=>speak(questionSpeech()));
+  els.stopSpeakBtn.addEventListener('click',()=>{ if ('speechSynthesis' in window) window.speechSynthesis.cancel(); setStatus('已停止朗讀。'); });
+  els.exportPdfBtn.addEventListener('click',()=>{ const t = nowInfo(); exportPdf([currentItem()], `${currentItem().成語}_成語閱讀理解教材_${t.file}.pdf`, t.display); });
+  els.downloadTxtBtn.addEventListener('click',()=>{ const t = nowInfo(); downloadFile(`${currentItem().成語}_成語閱讀學習單_${t.file}.txt`, learningSheetText([currentItem()], t.display), 'text/plain;charset=utf-8'); setStatus(`已下載 TXT 學習單，輸出時間：${t.display}。`); });
+  els.downloadJsonBtn.addEventListener('click',()=>{ const t = nowInfo(); downloadFile(`成語閱讀理解教材_${t.file}.json`, JSON.stringify(exportJsonData(t.display),null,2), 'application/json;charset=utf-8'); setStatus(`已下載 JSON，輸出時間：${t.display}。`); });
+  els.exportCsvBtn.addEventListener('click',exportHistoryCsv);
+  els.clearHistoryBtn.addEventListener('click',()=>{ localStorage.removeItem(STORAGE_HISTORY); renderHistory(); setStatus('已清除本機學習紀錄。'); });
+  window.addEventListener('keydown', event => {
+    if (!event.altKey || event.ctrlKey || event.metaKey) return;
+    const key = (event.key || '').toLowerCase();
+    const code = event.code || '';
+    let target = null;
+    if (key === 'r' || code === 'KeyR') target = els.speakArticleBtn;
+    if (key === 'q' || code === 'KeyQ') target = els.speakQuestionsBtn;
+    if (key === 's' || code === 'KeyS') target = els.stopSpeakBtn;
+    if (key === 'p' || code === 'KeyP') target = els.exportPdfBtn;
+    if (!target) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (typeof event.stopImmediatePropagation === 'function') event.stopImmediatePropagation();
+    target.click();
+  }, true);
+}
+function init() {
+  if (els.dataCount) els.dataCount.textContent = DATA.length.toLocaleString('zh-TW');
+  populateIdiomOptions(false);
+  loadProfile();
+  const savedTheme = localStorage.getItem(STORAGE_THEME) || 'default'; els.themeSelect.value = savedTheme; document.documentElement.dataset.theme = savedTheme === 'default' ? '' : savedTheme;
+  selectById(DATA[0]?.編號); bindEvents(); renderHistory(); loadVoices();
+  if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = loadVoices;
+  setTimeout(loadVoices, 600);
+  setStatus(`已載入 ${DATA.length.toLocaleString('zh-TW')} 筆教材。預設成語為「${DATA[0]?.成語 || ''}」。`);
+}
+init();
+</script>
+</body>
+</html>
