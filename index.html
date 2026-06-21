@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成語閱讀素養小麥麥</title>
+  <style>
+    :root {
+      --bg: #fbf5ff;
+      --panel: #ffffff;
+      --text: #201124;
+      --muted: #5f4868;
+      --primary: #7b2cbf;
+      --primary-dark: #5a189a;
+      --accent: #c77dff;
+      --soft: #f3e3ff;
+      --border: #d9b8ff;
+      --focus: #ffcc00;
+      --shadow: 0 18px 44px rgba(90, 24, 154, .16);
+      --radius: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.75;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(199, 125, 255, .38), transparent 28rem),
+        radial-gradient(circle at 90% 8%, rgba(255, 199, 233, .45), transparent 24rem),
+        linear-gradient(180deg, var(--bg), #fff);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: 1rem;
+      transform: translateY(-180%);
+      background: var(--primary-dark);
+      color: #fff;
+      padding: .7rem 1rem;
+      border-radius: 999px;
+      z-index: 20;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+      outline: 4px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .wrapper {
+      width: min(1080px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 2rem 0 1rem;
+    }
+
+    .hero {
+      background: rgba(255, 255, 255, .88);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(1.2rem, 4vw, 2.4rem);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "📚";
+      position: absolute;
+      right: 1.2rem;
+      bottom: .6rem;
+      font-size: clamp(3rem, 9vw, 6rem);
+      opacity: .12;
+      pointer-events: none;
+    }
+
+    h1 {
+      margin: 0 0 .7rem;
+      color: var(--primary-dark);
+      font-size: clamp(2.2rem, 6vw, 4.2rem);
+      line-height: 1.15;
+      letter-spacing: .04em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      max-width: 900px;
+    }
+
+    .category-title {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin: 1.1rem 0 .8rem;
+      padding: .45rem .85rem;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--primary-dark);
+      font-weight: 900;
+      border: 1.5px solid var(--border);
+    }
+
+    .info-box {
+      display: grid;
+      gap: .8rem;
+      margin-top: 1rem;
+    }
+
+    .info-line {
+      margin: 0;
+      padding: .85rem 1rem;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .info-line strong {
+      color: var(--primary-dark);
+    }
+
+    main {
+      padding: 1rem 0 3rem;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 1.2rem 0 1rem;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      color: var(--primary-dark);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+    }
+
+    .count-badge {
+      flex: 0 0 auto;
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      padding: .35rem .8rem;
+      background: #fff;
+      color: var(--primary-dark);
+      font-weight: 900;
+    }
+
+    .hall-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .hall-card {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: .9rem;
+      min-height: 88px;
+      padding: 1rem;
+      color: var(--text);
+      text-decoration: none;
+      background: rgba(255, 255, 255, .92);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 10px 24px rgba(90, 24, 154, .1);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+
+    .hall-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+      box-shadow: 0 18px 34px rgba(90, 24, 154, .18);
+    }
+
+    .hall-card:focus {
+      outline: 4px solid var(--focus);
+      outline-offset: 4px;
+    }
+
+    .card-number {
+      display: inline-grid;
+      place-items: center;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 18px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .card-title {
+      font-weight: 900;
+      color: var(--primary-dark);
+      line-height: 1.45;
+    }
+
+    .card-arrow {
+      color: var(--primary-dark);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    footer {
+      padding: 1.5rem 0 2.5rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .footer-panel {
+      background: rgba(255, 255, 255, .8);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 1rem;
+    }
+
+    @media (max-width: 780px) {
+      body {
+        font-size: 17px;
+      }
+
+      .hall-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hall-card {
+        grid-template-columns: auto 1fr;
+      }
+
+      .card-arrow {
+        grid-column: 2;
+      }
+
+      .section-title {
+        display: block;
+      }
+
+      .count-badge {
+        display: inline-block;
+        margin-top: .65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="wrapper">
+    <section class="hero" aria-labelledby="pageTitle">
+      <h1 id="pageTitle">成語閱讀素養小麥麥</h1>
+      <p class="subtitle">第一大類--品德修養與人格</p>
+      <div class="category-title" aria-label="目前分類">第一大類｜品德修養與人格</div>
+      <div class="info-box">
+        <p class="info-line"><strong>分類重點：</strong>以品格、修養、態度、氣節、信用、待人處世的內在品質為主。</p>
+        <p class="info-line"><strong>學習方向：</strong>適合人物評價、價值判斷、品德教育、生命教育與 SEL 情境。</p>
+      </div>
+    </section>
+  </header>
+
+  <main id="main" class="wrapper" tabindex="-1">
+    <div class="section-title">
+      <h2>教材大廳</h2>
+      <span class="count-badge">共 20 組｜第001-100篇</span>
+    </div>
+
+    <nav class="hall-grid" aria-label="品德修養與人格教材連結">
+        <a class="hall-card" href="01-idiom-virtue-001-005.html" aria-label="開啟01. 品德修養與人格 第001-005篇">
+          <span class="card-number">01</span>
+          <span class="card-title">品德修養與人格 第001-005篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="02-idiom-virtue-006-010.html" aria-label="開啟02. 品德修養與人格 第006-010篇">
+          <span class="card-number">02</span>
+          <span class="card-title">品德修養與人格 第006-010篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="03-idiom-virtue-011-015.html" aria-label="開啟03. 品德修養與人格 第011-015篇">
+          <span class="card-number">03</span>
+          <span class="card-title">品德修養與人格 第011-015篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="04-idiom-virtue-016-020.html" aria-label="開啟04. 品德修養與人格 第016-020篇">
+          <span class="card-number">04</span>
+          <span class="card-title">品德修養與人格 第016-020篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="05-idiom-virtue-021-025.html" aria-label="開啟05. 品德修養與人格 第021-025篇">
+          <span class="card-number">05</span>
+          <span class="card-title">品德修養與人格 第021-025篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="06-idiom-virtue-026-030.html" aria-label="開啟06. 品德修養與人格 第026-030篇">
+          <span class="card-number">06</span>
+          <span class="card-title">品德修養與人格 第026-030篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="07-idiom-virtue-031-035.html" aria-label="開啟07. 品德修養與人格 第031-035篇">
+          <span class="card-number">07</span>
+          <span class="card-title">品德修養與人格 第031-035篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="08-idiom-virtue-036-040.html" aria-label="開啟08. 品德修養與人格 第036-040篇">
+          <span class="card-number">08</span>
+          <span class="card-title">品德修養與人格 第036-040篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="09-idiom-virtue-041-045.html" aria-label="開啟09. 品德修養與人格 第041-045篇">
+          <span class="card-number">09</span>
+          <span class="card-title">品德修養與人格 第041-045篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="10-idiom-virtue-046-050.html" aria-label="開啟10. 品德修養與人格 第046-050篇">
+          <span class="card-number">10</span>
+          <span class="card-title">品德修養與人格 第046-050篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="11-idiom-virtue-051-055.html" aria-label="開啟11. 品德修養與人格 第051-055篇">
+          <span class="card-number">11</span>
+          <span class="card-title">品德修養與人格 第051-055篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="12-idiom-virtue-056-060.html" aria-label="開啟12. 品德修養與人格 第056-060篇">
+          <span class="card-number">12</span>
+          <span class="card-title">品德修養與人格 第056-060篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="13-idiom-virtue-061-065.html" aria-label="開啟13. 品德修養與人格 第061-065篇">
+          <span class="card-number">13</span>
+          <span class="card-title">品德修養與人格 第061-065篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="14-idiom-virtue-066-070.html" aria-label="開啟14. 品德修養與人格 第066-070篇">
+          <span class="card-number">14</span>
+          <span class="card-title">品德修養與人格 第066-070篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="15-idiom-virtue-071-075.html" aria-label="開啟15. 品德修養與人格 第071-075篇">
+          <span class="card-number">15</span>
+          <span class="card-title">品德修養與人格 第071-075篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="16-idiom-virtue-076-080.html" aria-label="開啟16. 品德修養與人格 第076-080篇">
+          <span class="card-number">16</span>
+          <span class="card-title">品德修養與人格 第076-080篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="17-idiom-virtue-081-085.html" aria-label="開啟17. 品德修養與人格 第081-085篇">
+          <span class="card-number">17</span>
+          <span class="card-title">品德修養與人格 第081-085篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="18-idiom-virtue-086-090.html" aria-label="開啟18. 品德修養與人格 第086-090篇">
+          <span class="card-number">18</span>
+          <span class="card-title">品德修養與人格 第086-090篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="19-idiom-virtue-091-095.html" aria-label="開啟19. 品德修養與人格 第091-095篇">
+          <span class="card-number">19</span>
+          <span class="card-title">品德修養與人格 第091-095篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+        <a class="hall-card" href="20-idiom-virtue-096-100.html" aria-label="開啟20. 品德修養與人格 第096-100篇">
+          <span class="card-number">20</span>
+          <span class="card-title">品德修養與人格 第096-100篇</span>
+          <span class="card-arrow" aria-hidden="true">進入 →</span>
+        </a>
+    </nav>
+  </main>
+
+  <footer class="wrapper">
+    <div class="footer-panel">
+      成語閱讀素養小麥麥｜第一大類：品德修養與人格
+    </div>
+  </footer>
+</body>
+</html>
